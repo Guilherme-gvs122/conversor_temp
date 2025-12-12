@@ -1,0 +1,1 @@
+alert('Ei! O JS executou');
